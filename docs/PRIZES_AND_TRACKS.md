@@ -1,4 +1,4 @@
-# HackRice 2024 - Prizes & Tracks
+# HackRice 2025 - Prizes & Tracks
 
 ## Total Prize Value: $10,200+
 
@@ -33,11 +33,6 @@
 - **Prize**: M5GO IoT Starter Kit
 - **Details**: Use MongoDB Atlas with $50 student credit or free tier
 - **Resources**: MongoDB University
-
-### Best Use of Auth0
-- **Prize**: Wireless Headphones
-- **Details**: Implement Auth0 APIs for authentication features
-- **Features**: Social sign-in, MFA, passwordless login
 
 ### Best Use of Gemini API
 - **Prize**: Google Swag
