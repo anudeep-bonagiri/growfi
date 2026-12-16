@@ -127,9 +127,8 @@ const userSchema = new mongoose.Schema({
 });
 
 // Middleware to update the updatedAt field on save
-userSchema.pre('save', function(next) {
+userSchema.pre('save', function() {
   this.updatedAt = new Date();
-  next();
 });
 
 // Virtual for user's current level based on XP
